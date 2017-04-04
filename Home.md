@@ -1,0 +1,1 @@
+í dag gerði ég,d..ddmf.sdm.
