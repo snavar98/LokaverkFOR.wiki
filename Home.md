@@ -1,1 +1,1 @@
-í dag gerði ég,d..ddmf.sdm.
+í dag Vann ég í gagnagrunni. Hlutapróf 3 var sett inn en það er ekki hluti af verkefninu.
