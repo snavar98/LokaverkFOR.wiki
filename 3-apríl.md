@@ -1,0 +1,1 @@
+kláraði gagnagrunn. vinn í tengingu við gagnagrunn. búinn að gera útlit forrits
