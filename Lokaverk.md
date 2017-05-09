@@ -1,0 +1,1 @@
+klára allt nema kvittun í dag. gengur allt annað upp í  verkefninu.
